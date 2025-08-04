@@ -1,0 +1,87 @@
+/*Estilos del calendario, hecho por AmirCode, distribuible y modificable*/
+
+/*Fuente de letra Poppins desde google fonts*/
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+/*Estilos basicos para el body*/
+body {
+  background-color: #303030;
+  color: #fafafa;
+  font-family: "Poppins";
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  height: 100vh;
+}
+/*Estilos basicos del calendario*/
+.calendar {
+  background-color: #505050;
+  width: 50vh;
+  height: 50vh;
+  border-radius: 20px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: relative;
+}
+/*Estilos del header*/
+#head-calendar {
+  background-color: #404040;
+  height: 10%;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+}
+/*Estilos de los botones del header*/
+#head-calendar button{
+  border: none;
+  border-radius: 50%;
+  background-color: transparent;
+  color: #fafafa;
+  font-size: 1.5em;
+  width: 2em;
+  height: 2em;
+  transform: scale(70%);
+  /*Un hover incrustado adentro del propio estilo para ahorrar tiempo*/
+  &:hover{
+    cursor: pointer;
+    background-color: #303030;
+  }
+}
+/*Input, MUY IMPORTANTE, ESTOS ESTILOS SE APLICAN PARA DAR APARIENCIA DEL DAY PICKER CON BOTON CUSTOM, ESTO NO ES 100% SEGURO, ASI QUE CUIDADO CON ESTE ESTILO, NO ME HAGO RESPONSABLE DE QUE NO FUNCIONE EN EL NAVEGADOR,  TRATARE DE VER SI LO CORRIGO */
+#calendarInp{
+  transform: scale(150%);
+  position: absolute;
+  left: 40%;
+  opacity: 0;
+  cursor: pointer;
+}
+/*Icono*/
+.myIcon{  
+  cursor: pointer;
+}
+/*Dias de la semana*/
+#weekNames {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  font-size: 1.2rem;
+}
+/*Centrando textos de los dias*/
+#weekNames span,
+#days div {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+/*Estilos del contenedor de los dias, SUPER IMPORTANTE QUE SEA GRID*/
+#days {
+  width: 100%;
+  height: 90%;
+  display: grid;
+  position: relative;
+  grid-template-columns: repeat(7, 1fr);
+  grid-template-rows: repeat(5, 1fr);
+  font-size: 1.2rem;
+}

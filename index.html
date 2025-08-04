@@ -1,0 +1,45 @@
+<!--Calendario hecho por AmirCode (YO)-->
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!--Importando Icono de calendario a traves de Google fonts-->
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=calendar_month"
+    />
+    <title>Calendario simple con HTML CSS y JS | WebApps #1 | AmirCode</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!--Titulo-->
+    <h1>Calendario</h1>
+    <!--Calendario-->
+    <article class="calendar">
+      <!--Cabezera-->
+      <header id="head-calendar">
+        <!--Botones y texto de mes actual-->
+        <button id="head-calendar-prev">&larr;</button>
+        <p id="head-calendar-text">MES AÑO</p>
+        <input type="date" id="calendarInp" />
+        <span class="material-symbols-outlined myIcon"> calendar_month </span>
+        <button id="head-calendar-next">&rarr;</button>
+      </header>
+      <!--Dias de la semana-->
+      <section id="weekNames">
+        <span>L</span>
+        <span>M</span>
+        <span>MI</span>
+        <span>J</span>
+        <span>V</span>
+        <span>S</span>
+        <span>D</span>
+      </section>
+      <!--Dias en numeros-->
+      <section id="days"></section>
+    </article>
+    <script src="script.js"></script>
+  </body>
+</html>
